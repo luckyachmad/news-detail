@@ -1,0 +1,54 @@
+{
+    "name": "app/news-detail-api",
+    "description": "Yii2 REST API for News Detail with PostgreSQL, Rate Limiting, and Loose Coupling Architecture",
+    "keywords": [
+        "yii2",
+        "rest-api",
+        "news",
+        "postgresql",
+        "rate-limiting"
+    ],
+    "type": "project",
+    "license": "MIT",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=7.4",
+        "yiisoft/yii2": "~2.0.45",
+        "yiisoft/yii2-bootstrap5": "~2.0.0",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "require-dev": {
+        "yiisoft/yii2-debug": "~2.1.0",
+        "yiisoft/yii2-gii": "~2.2.0",
+        "codeception/codeception": "^5.0",
+        "codeception/module-yii2": "^1.1",
+        "codeception/module-asserts": "^3.0",
+        "codeception/module-phpbrowser": "*"
+    },
+    "config": {
+        "process-timeout": 1800,
+        "fxp-asset": {
+            "installer-paths": {
+                "npm-asset-library": "vendor/npm",
+                "bower-asset-library": "vendor/bower"
+            }
+        },
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "app\\": ""
+        }
+    },
+    "scripts": {
+        "test": "./vendor/bin/codecept run unit"
+    }
+}

@@ -1,0 +1,36 @@
+#!/usr/bin/env php
+<?php
+/**
+ * =============================================================================
+ * CONSOLE APPLICATION ENTRY POINT (yii)
+ * =============================================================================
+ *
+ * Entry script for Yii2 console commands such as migrations.
+ *
+ * Usage:
+ *   php yii migrate              — Run database migrations
+ *   php yii migrate/create xxx   — Create a new migration
+ *   php yii serve --port=8080    — Start built-in PHP dev server
+ *
+ * @see https://www.yiiframework.com/doc/guide/2.0/en/tutorial-console
+ * =============================================================================
+ */
+
+// Composer autoloader
+require __DIR__ . '/vendor/autoload.php';
+
+// Yii2 framework bootstrap
+require __DIR__ . '/vendor/yiisoft/yii2/Yii.php';
+
+// ---------------------------------------------------------------------------
+// Environment constants
+// ---------------------------------------------------------------------------
+defined('YII_DEBUG') or define('YII_DEBUG', true);
+defined('YII_ENV') or define('YII_ENV', 'dev');
+
+// Load console configuration
+$config = require __DIR__ . '/config/console.php';
+
+$application = new yii\console\Application($config);
+$exitCode = $application->run();
+exit($exitCode);

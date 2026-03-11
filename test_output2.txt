@@ -1,0 +1,51 @@
+Codeception PHP Testing Framework v5.3.5 https://stand-with-ukraine.pp.ua
+
+Tests.unit Tests (18) --
+Modules: Asserts
+------------------------
++ ApiNewsControllerTest: View success (0.14s)
++ ApiNewsControllerTest: View not found (0.04s)
++ ApiNewsControllerTest: View missing slug (0.03s)
++ ApiNewsControllerTest: View empty slug (0.03s)
++ ApiNewsControllerTest: View wrong method post (0.03s)
++ ApiNewsControllerTest: View rate limit exceeded (0.02s)
++ ApiNewsControllerTest: Response content type json (0.02s)
+E NewsRepositoryTest: Find by slug with valid existing slug (0.03s)
+E NewsRepositoryTest: Find by slug with non existent slug (0.01s)
+E NewsRepositoryTest: Find by slug with empty string (0.01s)
++ NewsServiceTest: Get news by slug with valid slug repo returns data (0.02s)
++ NewsServiceTest: Get news by slug with valid slug repo returns null (0.00s)
++ NewsServiceTest: Get news by slug with empty slug short circuits (0.00s)
++ NewsServiceTest: Get news by slug with whitespace only slug (0.00s)
++ RateLimiterFilterTest: First request within limit (0.01s)
++ RateLimiterFilterTest: Request at exactly the limit (0.00s)
++ RateLimiterFilterTest: Request exceeding limit throws exception (0.00s)
++ RateLimiterFilterTest: Requests after window reset (2.01s)
+------------------------
+Time: 00:02.651, Memory: 20.00 MB
+
+There were 3 errors:
+1) NewsRepositoryTest: Find by slug with valid existing slug
+ Test  tests\unit\NewsRepositoryTest.php:testFindBySlugWithValidExistingSlug
+                                                   
+  [Error] Call to a member function set() on null  
+                                                   
+#1  C:\Users\sky_bluehands\Documents\Learning\nextJs\news-detail\tests\unit\NewsRepositoryTest.php:25
+#2  C:\Users\sky_bluehands\Documents\Learning\nextJs\news-detail\vendor\bin\codecept:119
+2) NewsRepositoryTest: Find by slug with non existent slug
+ Test  tests\unit\NewsRepositoryTest.php:testFindBySlugWithNonExistentSlug
+                                                   
+  [Error] Call to a member function set() on null  
+                                                   
+#1  C:\Users\sky_bluehands\Documents\Learning\nextJs\news-detail\tests\unit\NewsRepositoryTest.php:25
+#2  C:\Users\sky_bluehands\Documents\Learning\nextJs\news-detail\vendor\bin\codecept:119
+3) NewsRepositoryTest: Find by slug with empty string
+ Test  tests\unit\NewsRepositoryTest.php:testFindBySlugWithEmptyString
+                                                   
+  [Error] Call to a member function set() on null  
+                                                   
+#1  C:\Users\sky_bluehands\Documents\Learning\nextJs\news-detail\tests\unit\NewsRepositoryTest.php:25
+#2  C:\Users\sky_bluehands\Documents\Learning\nextJs\news-detail\vendor\bin\codecept:119
+
+ERRORS!
+Tests: 18, Assertions: 36, Errors: 3.
